@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#8f101b">
-<meta name="description" content="خانه توپچی‌ها؛ آشنایی با تاریخ پرافتخار آرسنال، افتخارات، لحظه‌های ماندگار و پیوستن به جامعه هواداران آرسنال در بله.">
-<meta property="og:title" content="GUNNERS | خانه توپچی‌ها">
-<meta property="og:description" content="یک‌جا برای تاریخ، افتخارات و شور هواداری آرسنال.">
+<meta name="description" content="ARSENAL1K؛ پایگاه اختصاصی هواداران آرسنال در بله. تاریخ باشگاه، افتخارات و راه پیوستن به جامعه توپچی‌ها.">
+<meta property="og:title" content="ARSENAL1K | جامعه هواداران آرسنال">
+<meta property="og:description" content="پایگاه اختصاصی کانال هواداران آرسنال در بله؛ @arsenal1k">
 <meta property="og:type" content="website">
-<title>GUNNERS | خانه توپچی‌ها</title>
+<title>ARSENAL1K | جامعه هواداران آرسنال</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -170,6 +170,119 @@ button,a{-webkit-tap-highlight-color:transparent}
 @media(max-width:680px){.wrap{width:calc(100% - 30px)}.nav{height:68px}.nav-links{display:none;position:absolute;top:68px;inset-inline:0;background:#151011;padding:18px 22px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.nav-links.open{display:flex}.nav-links a{padding:13px 0;border-bottom:1px solid #ffffff0d}.nav-links a:last-child{border:0}.menu-toggle{display:flex}.nav>.join-btn{margin-right:auto;padding:10px 12px;font-size:10px}.brand-mark{width:38px;height:38px}.brand-name{font-size:13px}.hero{grid-template-columns:1fr;padding-block:58px 72px;min-height:0;text-align:center}.hero-copy>p{margin-inline:auto;font-size:12px}.hero h1{font-size:clamp(47px,13vw,72px);letter-spacing:-2px}.hero-actions{justify-content:center}.hero-note{justify-content:center}.hero-art{min-height:360px;margin-top:12px}.cannon-stage{width:min(430px,100%)}.art-halo{width:330px}.orbit-label{font-size:9px}.label-one{right:0;top:10%}.label-two{left:0;bottom:12%}.scroll-cue{display:none}.section{padding-block:72px}.section-top{display:block;margin-bottom:28px}.section-desc{margin-top:13px}.story-main{padding:26px;min-height:330px}.story-side{gap:12px}.story-mini{padding:19px;min-height:155px}.story-mini h3{font-size:17px}.story-mini .mini-mark{width:43px;height:43px}.stats-band{grid-template-columns:repeat(2,1fr)}.stat{border-bottom:1px solid #d7c9b6}.stat:nth-child(2){border-left:0}.stat:nth-child(3),.stat:nth-child(4){border-bottom:0}.honour-grid{gap:10px}.honour-card{min-height:225px;padding:18px}.honour-card h3{font-size:14px}.honour-count{top:17px;left:17px;font-size:34px}.trophy-icon{width:45px;height:45px}.invincible-inner{grid-template-columns:1fr;text-align:center}.invincible-copy p{margin-inline:auto}.invincible-stamp{width:230px;margin-top:25px}.stamp-content strong{font-size:49px}.moments{gap:9px}.moment{min-height:175px;padding:17px 14px}.channel-panel{grid-template-columns:1fr;text-align:center;padding-block:55px;gap:25px}.channel-panel p{margin-inline:auto}.channel-panel .join-btn{justify-self:center;width:min(100%,320px)}.channel-handle{justify-content:center}.footer-inner{flex-direction:column;text-align:center}.footer-links{justify-content:center;flex-wrap:wrap}}
 @media(max-width:390px){.nav>.join-btn{display:none}.story-side{grid-template-columns:1fr}.story-mini{min-height:130px}.honour-grid{grid-template-columns:1fr}.honour-card{min-height:190px}.moments{grid-template-columns:1fr 1fr}.moment h3{font-size:13px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+/* ARSENAL1K responsive channel-first refinement */
+:root{--red:#b31327;--red2:#e1263b;--red3:#710d1b;--cream:#f7f3ee;--gold:#c9a36a;--dark:#0c0d10;--panel:#15171c}
+html,body{width:100%;max-width:100%;overflow-x:clip}
+body{background:#0c0d10}
+.wrap{width:min(1160px,calc(100% - 40px));min-width:0}
+.site-header{background:rgba(12,13,16,.94)}
+.nav{min-width:0;gap:clamp(8px,1.5vw,22px)}
+.brand{min-width:0;flex:0 1 auto;gap:10px}
+.brand-mark{width:42px;height:42px;flex:0 0 42px;border-radius:9px;background:#b31327;border:1px solid #d94b5b;box-shadow:none}
+.brand-mark svg{display:none}
+.brand-mark:after{content:"A1K";font:900 14px/1 Vazirmatn,sans-serif;letter-spacing:-1px;color:#fff}
+.brand-name{font-size:14px;letter-spacing:1.8px;white-space:nowrap}
+.brand-name small{letter-spacing:1.5px;font-size:8px}
+.nav-links{gap:clamp(10px,1.8vw,23px);min-width:0}
+.nav>.join-btn{flex:0 0 auto}
+.hero{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(16px,3vw,42px);min-width:0}
+.hero-copy,.hero-art{min-width:0}
+.hero h1{font-size:clamp(42px,5.5vw,76px);letter-spacing:-1.5px;overflow-wrap:anywhere}
+.hero h1 .outline{-webkit-text-stroke:0;color:#f5eee7}
+.hero h1 .red{color:#e1263b}
+.hero-copy>p{max-width:52ch}
+.hero-art{min-width:0;overflow:hidden}
+.channel-identity{position:relative;z-index:2;width:min(440px,92%);padding:clamp(24px,4vw,42px);border:1px solid rgba(255,255,255,.13);background:linear-gradient(145deg,#202128,#111216 70%);box-shadow:0 35px 90px #0008;overflow:hidden}
+.channel-identity:before{content:"";position:absolute;inset:0 auto 0 0;width:5px;background:linear-gradient(#e52a3b,#8c1020)}
+.channel-identity:after{content:"";position:absolute;width:250px;height:250px;border:1px solid #ffffff10;border-radius:50%;left:-105px;bottom:-150px;box-shadow:0 0 0 22px #ffffff05,0 0 0 48px #ffffff04}
+.identity-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:22px;border-bottom:1px solid #ffffff15}
+.identity-tag{font-size:9px;letter-spacing:2px;color:#c6a36f}
+.identity-live{display:flex;align-items:center;gap:7px;font-size:9px;color:#bcb5b1}
+.identity-live:before{content:"";width:6px;height:6px;border-radius:50%;background:#e52a3b;box-shadow:0 0 12px #e52a3b}
+.identity-name{font-size:clamp(36px,5vw,62px);font-weight:900;line-height:1;letter-spacing:-2px;margin:28px 0 10px;color:#fff}
+.identity-name span{color:#e1263b}
+.identity-caption{font-size:11px;color:#bcb5b1;line-height:2}
+.identity-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:30px}
+.identity-bottom strong{font-size:11px;color:#e7d7c6}
+.identity-bottom small{font-size:9px;color:#958b85;direction:ltr}
+.identity-line{height:2px;width:100%;margin-top:24px;background:linear-gradient(90deg,#e1263b 0 35%,#ffffff16 35%)}
+.orbit-label,.floating-star,.art-halo,.cannon-stage,.art-word{display:none!important}
+.ticker-track{animation-duration:48s}
+.section-title{overflow-wrap:anywhere}
+.story-grid,.story-side,.honour-grid,.moments,.invincible-inner,.channel-panel{min-width:0}
+.story-main,.story-mini,.honour-card,.moment{min-width:0}
+@media(max-width:900px){
+ .nav-links{gap:10px;font-size:11px}
+ .hero{grid-template-columns:minmax(0,1fr) minmax(0,.85fr)}
+ .hero-art{min-height:330px}
+ .hero h1{font-size:clamp(39px,6vw,58px)}
+}
+@media(max-width:680px){
+ .wrap{width:calc(100% - 32px)}
+ .nav{height:66px;gap:8px}
+ .brand{gap:7px}
+ .brand-mark{width:36px;height:36px;flex-basis:36px}
+ .brand-name{font-size:12px;letter-spacing:1px}
+ .brand-name small{font-size:7px;letter-spacing:.8px}
+ .nav>.join-btn{display:inline-flex;margin:0 0 0 auto;padding:9px 10px;font-size:10px;gap:5px;white-space:nowrap}
+ .nav>.join-btn svg{width:13px}
+ .menu-toggle{width:36px;height:36px;flex:0 0 36px}
+ .hero{display:flex;flex-direction:column;align-items:stretch;gap:18px;padding:58px 0 54px;text-align:right;min-height:0}
+ .hero-copy{width:100%;max-width:100%}
+ .eyebrow{max-width:100%;font-size:10px;white-space:normal}
+ .hero h1{font-size:clamp(39px,11vw,58px);line-height:1.3;letter-spacing:-1px;margin:20px 0 14px}
+ .hero-copy>p{font-size:12px;line-height:2.2;max-width:100%}
+ .hero-actions{justify-content:flex-start;gap:10px;margin-top:22px}
+ .hero-actions .join-btn{max-width:100%;white-space:normal;text-align:center;padding:12px 14px}
+ .hero-note{font-size:9px;margin-top:20px;line-height:1.8}
+ .hero-art{width:100%;min-height:0;height:auto;margin:4px 0 0;overflow:visible}
+ .channel-identity{width:100%;padding:24px}
+ .identity-name{font-size:44px}
+ .section{padding-block:65px}
+ .section-top{gap:10px}
+ .section-title{font-size:clamp(26px,7vw,36px)}
+ .section-desc{font-size:11px;line-height:2.1}
+ .story-grid{grid-template-columns:minmax(0,1fr)}
+ .story-main{min-height:290px;padding:23px}
+ .story-main h3{font-size:30px}
+ .story-side{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto;gap:10px}
+ .story-mini{min-height:150px;padding:14px;display:block}
+ .story-mini h3{font-size:14px;line-height:1.7}
+ .story-mini .mini-mark{width:36px;height:36px;margin-top:12px}
+ .stats-band{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .stat{min-width:0;padding:19px 8px}
+ .stat strong{font-size:31px}
+ .stat span{font-size:9px}
+ .honour-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .honour-card{padding:15px;min-height:220px}
+ .honour-card h3{font-size:13px;line-height:1.7}
+ .honour-card p{font-size:10px}
+ .honour-card .years{font-size:8px}
+ .honour-count{font-size:30px;left:12px;top:16px}
+ .trophy-icon{width:42px;height:42px}
+ .invincible-inner{grid-template-columns:minmax(0,1fr);gap:15px;text-align:center}
+ .invincible-copy p{font-size:12px}
+ .invincible-stamp{width:190px}
+ .moments{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .moment{padding:15px 12px;min-height:170px}
+ .moment h3{font-size:13px;line-height:1.7}
+ .moment p{font-size:9px}
+ .channel-panel{grid-template-columns:minmax(0,1fr);padding-block:48px;text-align:center}
+ .channel-panel .join-btn{justify-self:center;max-width:100%;white-space:normal}
+ .footer-inner{gap:14px}
+}
+@media(max-width:390px){
+ .wrap{width:calc(100% - 26px)}
+ .brand-name small{display:none}
+ .nav>.join-btn{font-size:9px;padding:8px}
+ .story-side{grid-template-columns:minmax(0,1fr)}
+ .story-mini{min-height:120px}
+ .honour-grid{grid-template-columns:minmax(0,1fr)}
+ .honour-card{min-height:185px}
+ .moments{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+}
+
 </style>
 </head>
 <body>
@@ -177,8 +290,8 @@ button,a{-webkit-tap-highlight-color:transparent}
 <header class="site-header">
  <div class="wrap nav">
   <a class="brand" href="#home" aria-label="Gunners home">
-   <span class="brand-mark"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M8 28h31l8-7 9 2-7 11H25l-5 7H9l6-9H8z" fill="#f4dfbd"/><path d="M38 28l7-7 7 1-5 7M15 33h28M22 41h-8" stroke="#7a101c" stroke-width="2.5" stroke-linecap="round"/><circle cx="22" cy="48" r="5" stroke="#f4dfbd" stroke-width="3"/><circle cx="43" cy="48" r="5" stroke="#f4dfbd" stroke-width="3"/></svg></span>
-   <span class="brand-name">GUNNERS<small>THE ARSENAL COMMUNITY</small></span>
+   <span class="brand-mark" aria-hidden="true"></span>
+   <span class="brand-name">ARSENAL1K<small>BALE FAN COMMUNITY</small></span>
   </a>
   <nav class="nav-links" id="navLinks" aria-label="ناوبری اصلی">
    <a href="#story">داستان آرسنال</a><a href="#honours">افتخارات</a><a href="#invincibles">شکست‌ناپذیرها</a><a href="#moments">لحظه‌های ماندگار</a><a href="#channel">کانال هواداری</a>
@@ -190,56 +303,29 @@ button,a{-webkit-tap-highlight-color:transparent}
 <main id="home">
 <section class="wrap hero">
  <div class="hero-copy">
-  <div class="eyebrow"><i></i> از ۱۸۸۶؛ یک عشق، یک نشان، یک خانواده</div>
-  <h1><span class="outline">شورِ</span><br><span class="red">توپچی‌ها</span><br>تمامی ندارد.</h1>
-  <p>اینجا خانه هوادارانی است که با نام آرسنال زندگی می‌کنند؛ از روزهای قدیمی هایبوری تا شب‌های پرشور امارات. تاریخ باشگاه را ورق بزن، افتخارات را دوباره مرور کن و به جمع توپچی‌ها در بله بپیوند.</p>
+  <div class="eyebrow"><i></i> پایگاه اختصاصی کانال هواداران آرسنال در بله</div>
+  <h1><span class="outline">ARSENAL</span><br><span class="red">1K</span><br>جامعه توپچی‌ها</h1>
+  <p>این صفحه برای معرفی کانال <bdi dir="ltr">@arsenal1k</bdi> ساخته شده؛ جایی برای دنبال‌کردن دنیای آرسنال، مرور تاریخ و افتخارات باشگاه و پیوستن به جمع هواداران در بله.</p>
   <div class="hero-actions">
    <a class="join-btn" href="https://ble.ir/arsenal1k/" target="_blank" rel="noopener noreferrer">به جمع توپچی‌ها بپیوند <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
    <a class="secondary-btn" href="#honours">کشف افتخارات <span>↓</span></a>
   </div>
-  <div class="hero-note">یک صفحه هواداری مستقل؛ ساخته‌شده برای عشق به آرسنال</div>
+  <div class="hero-note">وب‌سایت اختصاصی جامعه هواداری ARSENAL1K · مستقل از باشگاه رسمی</div>
  </div>
- <div class="hero-art" aria-label="تصویر گرافیکی توپ آرسنال">
-  <div class="art-halo"></div>
-  <span class="floating-star star-one">✦</span><span class="floating-star star-two">✧</span>
-  <div class="orbit-label label-one"><b>EST. 1886</b>بیش از یک قرن تاریخ</div>
-  <div class="orbit-label label-two"><b>COYG</b>COME ON YOU GUNNERS</div>
-  <div class="cannon-stage">
-   <svg viewBox="0 0 620 480" role="img" aria-label="توپ نمادین آرسنال در قاب تزئینی">
-    <defs>
-     <linearGradient id="shield" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d52b3b"/><stop offset=".55" stop-color="#9b1424"/><stop offset="1" stop-color="#5b0d18"/></linearGradient>
-     <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5dfb7"/><stop offset=".5" stop-color="#c59a5c"/><stop offset="1" stop-color="#f0d39b"/></linearGradient>
-     <filter id="soft"><feGaussianBlur stdDeviation="8"/></filter>
-    </defs>
-    <ellipse cx="310" cy="390" rx="185" ry="24" fill="#000" opacity=".5" filter="url(#soft)"/>
-    <g class="cannon-main">
-     <path d="M310 37 494 103v133c0 105-72 174-184 213C198 410 126 341 126 236V103z" fill="#0e0b0c" stroke="url(#gold)" stroke-width="5"/>
-     <path d="M310 53 477 113v121c0 94-64 155-167 194-103-39-167-100-167-194V113z" fill="url(#shield)" stroke="#f0d6aa" stroke-width="2"/>
-     <path d="M310 68 460 122v109c0 83-56 138-150 175-94-37-150-92-150-175V122z" fill="none" stroke="#f4dcb8" stroke-opacity=".3" stroke-width="2"/>
-     <text x="310" y="119" fill="#f7e7cb" text-anchor="middle" font-size="19" font-family="Arial,sans-serif" font-weight="700" letter-spacing="8">GUNNERS</text>
-     <g transform="translate(94 168)">
-      <path d="M68 83h220l44-32 75 8-38 47H198l-39 49H82l38-52H68z" fill="url(#gold)" stroke="#6b3c25" stroke-width="5" stroke-linejoin="round"/>
-      <path d="M294 83l43-32 55 5-29 32" fill="none" stroke="#fff0cf" stroke-width="6" stroke-linejoin="round"/>
-      <path d="M84 96h242" stroke="#6e3e2b" stroke-width="6" stroke-linecap="round"/>
-      <path d="M151 154l-22 41h64l27-41" fill="url(#gold)" stroke="#6b3c25" stroke-width="5" stroke-linejoin="round"/>
-      <path d="M232 150l-4 45h54l9-45" fill="url(#gold)" stroke="#6b3c25" stroke-width="5" stroke-linejoin="round"/>
-      <circle cx="139" cy="209" r="28" fill="#9b1424" stroke="url(#gold)" stroke-width="8"/>
-      <circle cx="270" cy="209" r="28" fill="#9b1424" stroke="url(#gold)" stroke-width="8"/>
-      <circle cx="139" cy="209" r="8" fill="#f0d9b0"/><circle cx="270" cy="209" r="8" fill="#f0d9b0"/>
-      <path d="M55 76h20v19H55z" fill="#f3dcb6"/>
-     </g>
-     <path d="M225 355h170" stroke="#f3dcb6" stroke-opacity=".5" stroke-width="2"/>
-     <text x="310" y="382" fill="#f3dcb6" text-anchor="middle" font-size="17" font-family="Arial,sans-serif" letter-spacing="5">NORTH LONDON</text>
-    </g>
-   </svg>
+ <div class="hero-art" aria-label="معرفی کانال ARSENAL1K">
+  <div class="channel-identity">
+   <div class="identity-top"><span class="identity-tag">BALE FAN COMMUNITY</span><span class="identity-live">کانال هواداری</span></div>
+   <div class="identity-name">ARSENAL<span>1K</span></div>
+   <div class="identity-caption">پایگاه هواداران آرسنال در بله<br>خبرها · تاریخ باشگاه · افتخارات · جامعه توپچی‌ها</div>
+   <div class="identity-line"></div>
+   <div class="identity-bottom"><strong>کانال اختصاصی هواداران</strong><small>@arsenal1k</small></div>
   </div>
-  <div class="art-word">VICTORIA CONCORDIA CRESCIT</div>
  </div>
  <div class="scroll-cue">SCROLL TO EXPLORE</div>
 </section>
-<div class="ticker" aria-label="شعارهای آرسنال"><div class="ticker-track">
- <div class="ticker-group"><span>VICTORIA CONCORDIA CRESCIT</span><span>THE GUNNERS</span><span>EST. 1886</span><span>ARSENAL FOREVER</span><span>COME ON YOU GUNNERS</span></div>
- <div class="ticker-group" aria-hidden="true"><span>VICTORIA CONCORDIA CRESCIT</span><span>THE GUNNERS</span><span>EST. 1886</span><span>ARSENAL FOREVER</span><span>COME ON YOU GUNNERS</span></div>
+<div class="ticker" aria-label="بخش‌های کانال و سایت"><div class="ticker-track">
+ <div class="ticker-group"><span>ARSENAL1K</span><span>اخبار و اتفاقات آرسنال</span><span>تاریخ و افتخارات</span><span>جامعه هواداران</span><span>کانال بله</span></div>
+ <div class="ticker-group" aria-hidden="true"><span>ARSENAL1K</span><span>اخبار و اتفاقات آرسنال</span><span>تاریخ و افتخارات</span><span>جامعه هواداران</span><span>کانال بله</span></div>
 </div></div>
 
 <section class="section wrap" id="story">
@@ -312,8 +398,8 @@ button,a{-webkit-tap-highlight-color:transparent}
 </section>
 </main>
 <footer class="footer"><div class="wrap footer-inner">
- <div class="footer-brand">GUNNERS<small>VICTORIA CONCORDIA CRESCIT</small></div>
- <div class="footer-copy">یک پروژه مستقل هواداری · ساخته‌شده با عشق به توپچی‌ها</div>
+ <div class="footer-brand">ARSENAL1K<small>BALE FAN COMMUNITY</small></div>
+ <div class="footer-copy">وب‌سایت اختصاصی کانال هواداری آرسنال در بله</div>
  <div class="footer-links"><a href="#home">بازگشت به بالا ↑</a><a href="https://ble.ir/arsenal1k/" target="_blank" rel="noopener noreferrer">کانال بله ↗</a></div>
 </div></footer>
 <a href="#home" class="back-top" id="backTop" aria-label="بازگشت به بالا">↑</a>
